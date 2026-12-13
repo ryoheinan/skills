@@ -8,7 +8,9 @@
     "fix": "vp check --fix"
   },
   "devDependencies": {
-    "typescript": "~5.9.3",
+    "@tsconfig/node26": "^26.0.2",
+    "@types/node": "^26.6.12",
+    "typescript": "~7.0.2",
     "vite": "catalog:",
     "vite-plus": "catalog:"
   },
