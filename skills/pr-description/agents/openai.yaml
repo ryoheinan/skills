@@ -4,7 +4,7 @@ interface:
   icon_small: "./assets/icon-small.png"
   icon_large: "./assets/icon-large.png"
   brand_color: "#2563EB"
-  default_prompt: "Use $pr-description to inspect this GitHub PR and related Linear ticket, draft an updated title and description, and wait for my approval before updating GitHub."
+  default_prompt: "Use $pr-description to review this PR and any related Linear or GitHub issues, draft a title and bilingual description for reviewers, and wait for my approval before updating GitHub."
 
 policy:
   allow_implicit_invocation: true
